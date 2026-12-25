@@ -19,7 +19,7 @@ Full-Stack & Applied AI Engineer, **2x AWS Certified** (`AIF-C01` & `CLF-C02`), 
 - **Full-Stack Web Development** — React, TypeScript, Tailwind CSS, Node.js
 - **Backend & API Engineering** — Java 25, Spring Boot, Hibernate/JPA, FastAPI, REST APIs
 - **Cloud & AI/ML** — AWS, Scikit-learn, XGBoost, LightGBM, SHAP
-- **Databases & Data Layer** — MySQL, PostgreSQL, SQLAlchemy, JDBC
+- **Databases & Data Layer** — MySQL, PostgreSQL, SQLAlchemy, JDBC , Oracle
 
 ---
 
