@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,100:4c1d95&height=200&section=header&text=Aakarsh%20Srivastava&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20%26%20Applied%20AI%20Engineer%20%C2%B7%202x%20AWS%20Certified&descSize=18&descAlignY=65&descColor=e2e8f0" alt="Aakarsh Srivastava Banner" />
+<img width="100%" src="./banner.svg" alt="Aakarsh Srivastava — Full-Stack &amp; Applied AI Engineer · 2x AWS Certified" />
+
+<br />
 
 *Reliable software feels effortless when it's built right. I engineer systems meant to hold up when it matters.*
 
@@ -19,7 +21,7 @@ Full-Stack & Applied AI Engineer, **2x AWS Certified** (`AIF-C01` & `CLF-C02`), 
 - **Full-Stack Web Development** — React, TypeScript, Tailwind CSS, Node.js
 - **Backend & API Engineering** — Java 25, Spring Boot, Hibernate/JPA, FastAPI, REST APIs
 - **Cloud & AI/ML** — AWS, Scikit-learn, XGBoost, LightGBM, SHAP
-- **Databases & Data Layer** — MySQL, PostgreSQL, SQLAlchemy, JDBC , Oracle
+- **Databases & Data Layer** — MySQL, PostgreSQL, SQLAlchemy, JDBC
 
 ---
 
@@ -107,7 +109,7 @@ Full-Stack & Applied AI Engineer, **2x AWS Certified** (`AIF-C01` & `CLF-C02`), 
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=itsMeAakarsh&show_icons=true&theme=tokyonight&bg_color=000000&title_color=A855F7&icon_color=C084FC&text_color=E2E8F0&hide_border=true&include_all_commits=true" alt="Aakarsh Srivastava's GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=itsMeAakarsh&show_icons=true&theme=tokyonight&bg_color=000000&title_color=A855F7&icon_color=C084FC&text_color=E2E8F0&hide_border=true" alt="Aakarsh Srivastava's GitHub Stats" height="165" />
 
 </div>
 
@@ -121,7 +123,7 @@ Full-Stack & Applied AI Engineer, **2x AWS Certified** (`AIF-C01` & `CLF-C02`), 
   <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" height="48" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;&nbsp;
-<a href="mailto:akkusrivastava313@gmail.com">
+<a href="mailto:aakarshh313@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" height="48" alt="Gmail" />
 </a>
 &nbsp;&nbsp;&nbsp;
@@ -131,6 +133,6 @@ Full-Stack & Applied AI Engineer, **2x AWS Certified** (`AIF-C01` & `CLF-C02`), 
 
 <br />
 
-[LinkedIn](https://www.linkedin.com/in/aakarsh-srivastava-86408b375) &nbsp;&nbsp;&nbsp;&nbsp; [Gmail](mailto:akkusrivastava313@gmail.com) &nbsp;&nbsp;&nbsp;&nbsp; [GitHub](https://github.com/itsMeAakarsh)
+[LinkedIn](https://www.linkedin.com/in/aakarsh-srivastava-86408b375) &nbsp;&nbsp;&nbsp;&nbsp; [Gmail](mailto:aakarshh313@gmail.com) &nbsp;&nbsp;&nbsp;&nbsp; [GitHub](https://github.com/itsMeAakarsh)
 
 </div>
