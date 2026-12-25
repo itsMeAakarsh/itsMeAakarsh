@@ -105,11 +105,11 @@ Full-Stack & Applied AI Engineer, **2x AWS Certified** (`AIF-C01` & `CLF-C02`), 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=itsMeAakarsh&hide_border=true&background=000000&ring=A855F7&fire=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=8B5CF6&stroke=4C1D95" alt="Aakarsh Srivastava's GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=itsMeAakarsh&hide_border=true&background=020617&ring=38BDF8&fire=60A5FA&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=60A5FA&stroke=1E3A8A" alt="Aakarsh Srivastava's GitHub Streak" />
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=itsMeAakarsh&show_icons=true&theme=tokyonight&bg_color=000000&title_color=A855F7&icon_color=C084FC&text_color=E2E8F0&hide_border=true" alt="Aakarsh Srivastava's GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=itsMeAakarsh&show_icons=true&theme=tokyonight&bg_color=020617&title_color=38BDF8&icon_color=60A5FA&text_color=E2E8F0&hide_border=true" alt="Aakarsh Srivastava's GitHub Stats" height="165" />
 
 </div>
 
