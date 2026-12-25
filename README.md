@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Aakarsh Srivastava — Full-Stack &amp; Applied AI Engineer · 2x AWS Certified" />
+<img width="100%" src="./banner-navy.svg" alt="Aakarsh Srivastava — Full-Stack &amp; Applied AI Engineer · 2x AWS Certified" />
 
 <br />
 
