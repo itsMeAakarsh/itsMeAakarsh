@@ -119,17 +119,7 @@ Full-Stack & Applied AI Engineer, **2x AWS Certified** (`AIF-C01` & `CLF-C02`), 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/aakarsh-srivastava-86408b375">
-  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" height="48" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:aakarshh313@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" height="48" alt="Gmail" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/itsMeAakarsh">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" />
-</a>
+<a href="https://www.linkedin.com/in/aakarsh-srivastava-86408b375"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" height="48" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:aakarshh313@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" height="48" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/itsMeAakarsh"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /></a>
 
 <br />
 
